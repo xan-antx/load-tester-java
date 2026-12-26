@@ -2,3 +2,5 @@
 mvnw text eol=lf
 *.sh text eol=lf
 mvnw.cmd text eol=crlf
+.claude/** linguist-vendored
+.impeccable/** linguist-vendored
