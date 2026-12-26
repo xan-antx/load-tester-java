@@ -119,7 +119,7 @@ untested cases never looks all-green.**
 ## Brand Commitments
 
 - **Name:** Elevate Load Tester.
-- **Team:** Team Elevate (Vivek Pandey, Anant Agrawal, Piyush Singh).
+- **Built by:** Anant Agrawal (solo).
 - **Course context:** Enterprise Web Application (UCS553). This is the Java
   edition of the product; the original Python version (Flask + Locust) is
   https://github.com/xan-antx/load-tester.

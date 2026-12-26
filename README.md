@@ -7,12 +7,12 @@ each, and reports which answers were wrong while the target is under load. Runs 
 judged against an SLO (PASS/FAIL), compared with each other and with a baseline,
 and a capacity finder climbs the load step by step to find the breaking point.
 
-This is the Java 21 rewrite of our earlier Python version (Flask + Locust). The
+This is the Java 21 rewrite of my earlier Python version (Flask + Locust). The
 backend is a genuine Java implementation: **our own load engine** on virtual threads
 with `java.net.http.HttpClient` and HdrHistogram, no Locust, Gatling or JMeter. The
 React frontend is the same app, talking to the Java backend through the same REST API.
 
-**Team:** Anant Agrawal, Vivek Pandey, Piyush
+Designed and built solo by Anant Agrawal.
 
 The app has three views: **New test** (target, cases, load), **Run** (findings first, then
 figures, SLO, cases, failure reasons, timeline) and **History** (past runs, compare, baselines).
